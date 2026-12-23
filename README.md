@@ -123,13 +123,9 @@ I am a **Full-Stack Software Engineer**  currently pursuing a Bachelor of Scienc
     <img src="https://img.shields.io/badge/Email-yaredbaby21@gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
   </a>
   &nbsp;
-  <a href="https://www.upwork.com">
-    <img src="https://img.shields.io/badge/Upwork-Hire_Me-14a800?style=for-the-badge&logo=upwork&logoColor=white" alt="Upwork" />
-  </a>
+  
 </div>
 
-<br />
 
-<div align="center">
-  <sub>⭐ <i>"Passionate about building scalable systems, mentoring the next generation of engineers, and creating AI-native developer tooling."</i></sub>
-</div>
+
+
