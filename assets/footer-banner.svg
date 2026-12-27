@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 96" width="100%" height="100%" role="img" aria-label="Let's build something reliable together">
+  <defs>
+    <linearGradient id="fBg" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#070b14" />
+      <stop offset="50%" stop-color="#0f172a" />
+      <stop offset="100%" stop-color="#070b14" />
+    </linearGradient>
+    <linearGradient id="fLine" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#2de2c2" stop-opacity="0.2" />
+      <stop offset="50%" stop-color="#6366f1" stop-opacity="0.9" />
+      <stop offset="100%" stop-color="#2de2c2" stop-opacity="0.2" />
+    </linearGradient>
+  </defs>
+
+  <rect x="2" y="2" width="1196" height="92" rx="14" fill="url(#fBg)" stroke="#1e293b" stroke-width="1.5" />
+  <rect x="80" y="2" width="1040" height="2" fill="url(#fLine)" />
+
+  <text x="40" y="43" fill="#e2e8f0" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14" font-weight="600">
+    <tspan fill="#2de2c2">yared@omarchy</tspan><tspan fill="#64748b">:</tspan><tspan fill="#818cf8">~/collaborate</tspan><tspan fill="#64748b">$ </tspan>echo "Let's build something reliable together."
+    <tspan fill="#2de2c2">▋<animate attributeName="opacity" values="1;0;1" dur="1.1s" repeatCount="indefinite" /></tspan>
+  </text>
+
+  <text x="40" y="70" fill="#94a3b8" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="13">
+    Open to remote Backend, Full-Stack &amp; Applied AI engineering roles, internships, and select contract engagements · Usually responds within 24h.
+  </text>
+</svg>
