@@ -17,9 +17,6 @@
   <a href="https://www.linkedin.com/in/yared-aregayehu">
     <img src="https://img.shields.io/badge/LinkedIn-Yared_Aregayehu-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
-  <a href="https://www.upwork.com/freelancers/~01d753e6390a3edfe6">
-    <img src="https://img.shields.io/badge/Upwork-5.0%E2%98%85_Top_Rated-14A800?style=for-the-badge&logo=upwork&logoColor=white" alt="Upwork" />
-  </a>
   <a href="https://t.me/Arstatalis">
     <img src="https://img.shields.io/badge/Telegram-@Arstatalis-26A5E4?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram" />
   </a>
